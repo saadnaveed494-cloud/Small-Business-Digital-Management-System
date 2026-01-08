@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Digital Cafe | Management System</title>
+    <style>
+        /* --- CSS STYLING (The Design) --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fdfaf5; /* Cream background */
+            color: #3d2b1f; /* Dark Coffee text */
+            line-height: 1.6;
+        }
+
+        header {
+            background: #6f4e37; /* Coffee Brown */
+            color: #fff;
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 5px solid #d2a679;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            background: #3d2b1f;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #f1e5d1;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #d2a679;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+
+        .menu-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .menu-table th, .menu-table td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+            text-align: left;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #6f4e37;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #5a3e2b;
+        }
+
+        footer {
+            background: #3d2b1f;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>THE DIGITAL CAFE</h1>
+        <p>A Small Business Management Project</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#management">Management Team</a>
+    </nav>
+
+    <div id="home" class="container">
+        <div class="card">
+            <h2>Modernizing Small Business</h2>
+            <p>We are replacing traditional paper records with a digital system. By using <strong>MS Access</strong> for data and <strong>MS Excel</strong> for profit analysis, our cafe runs more efficiently.</p>
+            <a href="#menu" class="btn">View Our Items</a>
+        </div>
+    </div>
+
+    <div id="menu" class="container">
+        <div class="card">
+            <h2>Our Digital Menu</h2>
+            <table class="menu-table">
+                <tr>
+                    <th>Item Name</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                </tr>
+                <tr>
+                    <td>Caramel Macchiato</td>
+                    <td>Hot Coffee</td>
+                    <td>Rs. 550</td>
+                </tr>
+                <tr>
+                    <td>Chocolate Brownie</td>
+                    <td>Pastry</td>
+                    <td>Rs. 300</td>
+                </tr>
+                <tr>
+                    <td>Club Sandwich</td>
+                    <td>Snacks</td>
+                    <td>Rs. 650</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div id="management" class="container">
+        <div class="card">
+            <h3>Project Contributors</h3>
+            <p><strong>Saad:</strong> Web & Git Manager</p>
+            <p><strong>Anayatullah:</strong> Database & Finance</p>
+            <p><strong>Haider:</strong> Documentation & UI/UX</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Small Business Digital Management System</p>
+        <p>GitHub Repository Link: <a href="https://github.com/saadnaveed494-cloud/Small-Business-Digital-Mnagement-System.git" style="color: #d2a679;">Project Link</a></p>
+    </footer>
+
+</body>
+</html>
